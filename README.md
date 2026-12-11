@@ -102,12 +102,12 @@ bucket.
 ## Third-party software
 
 - [Electron](https://www.electronjs.org) (MIT).
-- **FFmpeg** — used by the video editor to save trimmed, cropped or framed
-  videos. It isn't stored in this repository: `npm install` downloads a macOS
-  build through the [`ffmpeg-static`](https://github.com/eugeneware/ffmpeg-static)
-  package, and the app bundles it with its license (`ffmpeg.LICENSE`, GPL).
-  FFmpeg's source code is available at <https://ffmpeg.org/download.html> and
-  the build scripts at <https://github.com/eugeneware/ffmpeg-static>.
+- **FFmpeg**: used by the video editor to save trimmed, cropped or framed
+  videos. The app bundles a macOS build from the
+  [`ffmpeg-static`](https://github.com/eugeneware/ffmpeg-static) package,
+  together with its license (`ffmpeg.LICENSE`, GPL). FFmpeg's source code is
+  available at <https://ffmpeg.org/download.html> and the build scripts at
+  <https://github.com/eugeneware/ffmpeg-static>.
 - Short links: [spoo.me](https://spoo.me) (free, open-source URL shortener).
 
 ## License
