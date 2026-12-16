@@ -12,10 +12,11 @@ the app ships with no accounts, keys or servers of its own.
 **Screenshots and markup**
 - `⇧⌘S` (default) opens macOS's own selection tool; press Space for a window.
 - The markup window appears right away: pen, highlighter, arrow, line,
-  rectangle, ellipse, text and blur, with colors and three sizes.
+  rectangle, ellipse, text, number badges and blur, with colors (including any
+  color picked from the screen) and three sizes.
 - Everything you draw stays editable: hover to move, drag corners to resize,
   double-click text to edit, `Delete` to remove. Undo covers all of it.
-- Background frame: gradients, a solid color or your own image, with padding,
+- Background frame: gradients, a solid color or your own images, with padding,
   rounded corners and a shadow.
 - Nothing is saved until you choose: **Clipboard** (`⌘C`, works the instant
   the screenshot snaps), **Upload** or **Save As…**. Close or `Esc` discards it.
@@ -53,6 +54,10 @@ the app ships with no accounts, keys or servers of its own.
   connections from your own Mac only, and only with your access token.
 - By default Capture asks you before an agent uploads, deletes or records, and
   notifies you when one takes a screenshot.
+- **Connect to Chrome** (Settings → General, optional): agents can capture a
+  Chrome tab while its window is minimized or hidden, and Capture finds what to
+  mark on the page, for more accurate boxes. It uses Chrome's remote debugging
+  setting: tick the box Chrome shows and click **Allow**.
 
 **Everything else**
 - Light, dark (Midnight) or automatic theme, with your own window color, tint
@@ -64,7 +69,7 @@ the app ships with no accounts, keys or servers of its own.
 
 ## Install
 
-Requires macOS 12 or later. Recording system audio needs macOS 13.
+Requires macOS 13 or later.
 
 1. Download Capture from the
    [latest release](https://github.com/zeffou/capture/releases/latest):
@@ -75,8 +80,8 @@ Requires macOS 12 or later. Recording system audio needs macOS 13.
 4. Look for the Capture icon in the menu bar.
 
 macOS asks for permissions the first time you use each feature:
-**Screen Recording** (screenshots and recordings), and **Camera** /
-**Microphone** only if you turn those toggles on. After granting Screen
+**Screen Recording** (screenshots and recordings), **Accessibility** (scrolling
+capture), and **Camera** / **Microphone** only if you turn those toggles on. After granting Screen
 Recording, quit and reopen Capture.
 
 ### Updates
@@ -122,7 +127,7 @@ free 10 GB.
    bucket name and the public URL → **Test Connection** → **Save**.
 
 Where these are stored: in Capture's settings file on your Mac
-(`~/Library/Application Support/capture/config.json`), with the secret
+(`~/Library/Application Support/Capture/config.json`), with the secret
 encrypted by the macOS Keychain. The keys are only used with the provider you
 pick.
 
@@ -138,12 +143,6 @@ pick.
 
 ## Third-party software
 
-- [Electron](https://www.electronjs.org) (MIT).
-- **FFmpeg**: used by the video editor. The app bundles a macOS build from the
-  [`ffmpeg-static`](https://github.com/eugeneware/ffmpeg-static) package with
-  its license (`ffmpeg.LICENSE`, GPL). FFmpeg's source code is available at
-  <https://ffmpeg.org/download.html> and the build scripts at
-  <https://github.com/eugeneware/ffmpeg-static>.
 - Short links: [spoo.me](https://spoo.me) (free, open-source URL shortener).
 
 ## License
